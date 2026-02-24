@@ -1,0 +1,130 @@
+.welcome-container {
+    min-height: 100vh;
+    background: var(--bg-main);
+}
+
+.hero-section {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    background: radial-gradient(circle at center, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+}
+
+.hero-badge {
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.hero-title {
+    font-size: clamp(3rem, 10vw, 6rem);
+    line-height: 1.1;
+    margin-bottom: 2rem;
+    color: var(--text-main);
+}
+
+.hero-title span {
+    color: transparent;
+    -webkit-text-stroke: 1px var(--primary);
+}
+
+.hero-subtitle {
+    color: var(--text-muted);
+    font-size: 1.25rem;
+    max-width: 800px;
+    margin: 0 auto 3.5rem;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.btn-outline {
+    padding: 1rem 2.5rem;
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text-main);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+.btn-outline:hover {
+    background: var(--border);
+}
+
+.features-showcase {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: -100px;
+    position: relative;
+    z-index: 10;
+    padding-bottom: 100px;
+}
+
+.feature-card {
+    padding: 3rem 2rem;
+    text-align: center;
+    border-radius: var(--radius);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.f-icon {
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+}
+
+.feature-card h3 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.feature-card p {
+    color: var(--text-muted);
+}
+
+.brand-statement {
+    padding: 8rem 0;
+    text-align: center;
+    max-width: 900px !important;
+}
+
+.brand-statement h2 {
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    color: var(--primary);
+}
+
+.brand-statement p {
+    font-size: 1.5rem;
+    color: var(--text-muted);
+    font-style: italic;
+    font-weight: 300;
+}
+
+@media (max-width: 1024px) {
+    .features-showcase {
+        grid-template-columns: 1fr;
+        margin-top: 0;
+        padding-top: 4rem;
+    }
+
+    .hero-section {
+        height: auto;
+        padding: 8rem 0;
+    }
+}
